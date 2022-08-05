@@ -20,4 +20,8 @@ Mockups of Acquire
 ![player_turn7](https://user-images.githubusercontent.com/99525537/183094035-24bf76e8-a8bc-4f87-8e3e-0bd69f970aee.jpeg)
 ![player_turn8](https://user-images.githubusercontent.com/99525537/183094037-06d6409f-aa28-4512-a41f-09dfb354d3ca.jpeg)
 ![player_turn9](https://user-images.githubusercontent.com/99525537/183094042-5b3427bf-d217-4453-b847-a623cfe28a86.jpeg)
+![merge1](https://user-images.githubusercontent.com/99525537/183094933-b6b8b077-fbdf-4c96-afe0-42f46109113c.jpeg)
+![merge2](https://user-images.githubusercontent.com/99525537/183094949-fc44fc05-8266-489c-8fd3-3530ecd02f0c.jpeg)
+![merge3](https://user-images.githubusercontent.com/99525537/183094958-cbcb7634-35a5-43c8-9c54-ab76c2f77ce4.jpeg)
+![merge4](https://user-images.githubusercontent.com/99525537/183094962-c2dfa49b-e40f-4a73-9af4-139e95fdc625.jpeg)
 
