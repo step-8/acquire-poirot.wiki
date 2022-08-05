@@ -11,4 +11,13 @@ Mockups of Acquire
 ![d5](https://user-images.githubusercontent.com/99525537/183092600-9db13c39-1216-4d87-9557-b15d6b0bdbb6.jpeg)
 ![d6](https://user-images.githubusercontent.com/99525537/183092606-df01418e-b7e9-49a2-99ff-3f68d1224dd7.jpeg)
 
+![player_turn1](https://user-images.githubusercontent.com/99525537/183094002-8b11ea2b-a202-4bda-9d03-b1033fded6ce.jpeg)
+![player_turn2](https://user-images.githubusercontent.com/99525537/183094018-2363aa75-ebd4-407e-aa1a-e5331fb0d371.jpeg)
+![player_turn3](https://user-images.githubusercontent.com/99525537/183094021-39846093-9bc1-4e0f-9f73-55b4c99f5e45.jpeg)
+![player_turn4](https://user-images.githubusercontent.com/99525537/183094024-17e39ca4-86f3-4c7c-a361-4f5a2dc4fef5.jpeg)
+![player_turn5](https://user-images.githubusercontent.com/99525537/183094029-6867c73b-8ee6-4b41-b4e9-363ca74e0f76.jpeg)
+![player_turn6](https://user-images.githubusercontent.com/99525537/183094033-7084814d-8dff-4794-ba2c-1d977bb1d291.jpeg)
+![player_turn7](https://user-images.githubusercontent.com/99525537/183094035-24bf76e8-a8bc-4f87-8e3e-0bd69f970aee.jpeg)
+![player_turn8](https://user-images.githubusercontent.com/99525537/183094037-06d6409f-aa28-4512-a41f-09dfb354d3ca.jpeg)
+![player_turn9](https://user-images.githubusercontent.com/99525537/183094042-5b3427bf-d217-4453-b847-a623cfe28a86.jpeg)
 
