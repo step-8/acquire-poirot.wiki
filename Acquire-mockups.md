@@ -18,6 +18,9 @@ Mockups of Acquire
 ![d5](https://user-images.githubusercontent.com/99525537/183092600-9db13c39-1216-4d87-9557-b15d6b0bdbb6.jpeg)
 ![d6](https://user-images.githubusercontent.com/99525537/183092606-df01418e-b7e9-49a2-99ff-3f68d1224dd7.jpeg)
 
+* Information card
+![information_card](https://user-images.githubusercontent.com/99525537/183098471-6ca93f29-1eea-4547-9f0b-8a6711b4da89.jpeg)
+
 * Player turn
 
 ![player_turn1](https://user-images.githubusercontent.com/99525537/183094002-8b11ea2b-a202-4bda-9d03-b1033fded6ce.jpeg)
