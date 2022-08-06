@@ -2,12 +2,12 @@ Mockups of Acquire
 
 * Joining game
 
-![landing_page](https://user-images.githubusercontent.com/99525537/183088304-85a56458-c767-47b5-8ca0-c0d0b9186ac3.png)
-<img width="1168" alt="guide" src="https://user-images.githubusercontent.com/99525537/183090917-1c362242-fb98-4f2f-b47d-bbc73890632b.png">
+<img width="1053" alt="Screenshot 2022-08-06 at 5
+51 23 PM" src="https://user-images.githubusercontent.com/99536474/183248772-46bd4ff0-4533-43e0-9a91-94f100e2998e.png">
 
-<img width="1172" alt="create_game" src="https://user-images.githubusercontent.com/99525537/183095386-0380c010-5a8d-4816-bdfa-2b5c05c845f3.png">
-<img width="1194" alt="waiting_lobby" src="https://user-images.githubusercontent.com/99525537/183088308-8703add4-f303-44a5-8bb1-45b27a831662.png">
-<img width="1177" alt="join_game" src="https://user-images.githubusercontent.com/99525537/183090097-8231c212-0d10-4af1-87c1-e64d60027838.png">
+<img width="1536" alt="Screenshot 2022-08-06 at 5 56 24 PM" src="https://user-images.githubusercontent.com/99536474/183248909-5b055984-addf-48a7-b40a-6f7430d479b7.png">
+
+
 
 * Deciding Players Order
 
